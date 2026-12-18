@@ -1,0 +1,7 @@
+numpy>=2.0
+matplotlib>=3.8
+qiskit>=2.0
+qiskit-aer>=0.17
+pennylane>=0.40
+pylatexenc>=2.10
+jupyter
