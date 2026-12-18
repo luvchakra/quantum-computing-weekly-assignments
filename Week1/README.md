@@ -10,6 +10,8 @@
 | File | What it is |
 |---|---|
 | [`Week1_Assignment.ipynb`](Week1_Assignment.ipynb) | Completed notebook for Tasks 1 to 7 and the optional challenge, executed with all outputs |
+| [`Week1_Coding_Solutions.ipynb`](Week1_Coding_Solutions.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/luvchakra/quantum-computing-weekly-assignments/blob/main/Week1/Week1_Coding_Solutions.ipynb) | Coding tasks only (Tasks 2 to 7 and the challenge), with background notes before each task; install cell runs automatically in Colab |
+| [`Week1_Written_Answers.docx`](Week1_Written_Answers.docx) | All non-coding answers (theory, hand calculations, explanations); upload to Google Drive to open as a Google Doc |
 | [`figures/`](figures) | Plots, circuit diagrams and Bloch spheres saved by the notebook (used below as screenshots) |
 | [`requirements.txt`](requirements.txt) | Python packages needed to run the notebook |
 
